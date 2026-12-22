@@ -331,9 +331,9 @@
 <div align="center">
 
 <!-- START_SECTION:quote -->
-> *"Talk is cheap. Show me the code."*
+> *"In mathematics, the art of asking questions is more valuable than solving problems."*
 >
-> <div align="right">— Linus Torvalds</div>
+> <div align="right">— Georg Cantor</div>
 <!-- END_SECTION:quote -->
 
 </div>
